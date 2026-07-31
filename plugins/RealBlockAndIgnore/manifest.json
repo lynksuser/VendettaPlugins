@@ -1,0 +1,15 @@
+{
+    "name": "RealBlockAndIgnore",
+    "description": "Hides messages and prevents resurfacing of DMs in channel list from blocked and ignored users",
+    "authors": [
+        {
+            "name": "lynksuser",
+            "id": "000000000000000000"
+        }
+    ],
+    "main": "dist/index.js",
+    "hash": "",
+    "vendetta": {
+        "icon": "ic_message_delete"
+    }
+}
